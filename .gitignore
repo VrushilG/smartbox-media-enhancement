@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Environment variables — contains credentials, never commit
+.env
+
+# Model weights — auto-downloaded from HuggingFace on first run
+weights/
+*.pth
+
+# Input/output images — binary assets, not source code
+images/input/
+images/output/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
